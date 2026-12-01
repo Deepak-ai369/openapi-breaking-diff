@@ -1,0 +1,1 @@
+{"openapi":"3.0.0","paths":{"/users":{"get":{"parameters":[{"name":"limit","in":"query","schema":{"type":"integer"}}],"responses":{"200":{},"404":{}}},"delete":{"responses":{"204":{}}}},"/orders":{"get":{"responses":{"200":{}}}}}}
